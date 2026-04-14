@@ -1,34 +1,49 @@
-# dependencies (bun install)
-node_modules
+```
+# Dependencies
+node_modules/
+.bun/
 
-# output
-out
-dist
-*.tgz
+# Build outputs
+dist/
+build/
+coverage/
+htmlcov/
 
-# code coverage
-coverage
-*.lcov
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
 
-# logs
-logs
-_.log
-report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
-
-# dotenv environment variable files
+# Environment variables
 .env
-.env.development.local
-.env.test.local
-.env.production.local
 .env.local
+*.env.*
 
-# caches
-.eslintcache
-.cache
-*.tsbuildinfo
+# Cache directories
+.cache/
+.node_modules/
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
+coverage/
 
-# IntelliJ based IDEs
-.idea
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Finder (MacOS) folder config
+# OS generated
 .DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+```

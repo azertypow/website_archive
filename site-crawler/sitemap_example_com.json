@@ -1,0 +1,9 @@
+{
+  "domain": "example.com",
+  "tree": {
+    "url": "https://example.com/",
+    "children": []
+  },
+  "allLinks": [],
+  "totalPages": 1
+}
