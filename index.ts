@@ -18,7 +18,7 @@ class SiteCrawler {
   private allLinks: string[] = []
   private baseUrl: URL
 
-  constructor(private domain: string) {
+  constructor(domain: string) {
     // Ensure the domain has a protocol
     const urlWithProtocol = domain.startsWith("http") ? domain : `https://${domain}`
     this.baseUrl = new URL(urlWithProtocol)
